@@ -1,0 +1,2949 @@
+{
+    "version": "0.4",
+    "title": "Single Service Details",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "elementor_library_type": "page",
+        "additional_template_information": [
+            "This is a \"Page\" template for Elementor Pro."
+        ],
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "36c39307",
+            "settings": {
+                "min_height": {
+                    "unit": "vh",
+                    "size": 64,
+                    "sizes": []
+                },
+                "min_height_tablet": {
+                    "unit": "vh",
+                    "size": 56,
+                    "sizes": []
+                },
+                "min_height_mobile": {
+                    "unit": "vh",
+                    "size": 72,
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "flex-start",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/custom-furniture-delivery-and-assembly-master-attaching-white-door-to-wooden-cabinet.jpg",
+                    "id": 1784,
+                    "size": "",
+                    "alt": "Custom furniture delivery and assembly master attaching white door to wooden cabinet",
+                    "source": "library"
+                },
+                "background_position": "bottom center",
+                "background_attachment": "fixed",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.76,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "248",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=secondary"
+                },
+                "boxed_width_tablet": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                },
+                "boxed_width_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "172",
+                    "right": "40",
+                    "bottom": "80",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "186",
+                    "right": "20",
+                    "bottom": "72",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "_title": "Page Title",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 664,
+                    "sizes": []
+                }
+            },
+            "elements": [
+                {
+                    "id": "6aa6b0d0",
+                    "settings": {
+                        "selected_icon": {
+                            "value": "",
+                            "library": ""
+                        },
+                        "title_text": "Custom Furniture Design",
+                        "description_text": "Handcrafted furniture tailored to your style, space, and needs with premium materials and expert craftsmanship.",
+                        "title_size": "h1",
+                        "text_align": "center",
+                        "title_bottom_space": {
+                            "unit": "px",
+                            "size": 12,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=89f3d73",
+                            "description_typography_typography": "globals\/typography?id=ce2976e",
+                            "description_color": "globals\/colors?id=4b3e596"
+                        },
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 50,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-box",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "6fe5723c",
+            "settings": {
+                "flex_direction": "row",
+                "flex_gap": {
+                    "unit": "px",
+                    "size": 60,
+                    "column": "60",
+                    "row": "60",
+                    "isLinked": true
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "_title": "Service Details and Sidebar",
+                "flex_direction_tablet": "column",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "60",
+                    "bottom": "0",
+                    "left": "60",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "20",
+                    "bottom": "0",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "margin_mobile": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "77b9876e",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": "66.6666"
+                        },
+                        "_title": "Service Details",
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "48907608",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "title_text": "Designed for You, Crafted to Last",
+                                "description_text": "Your space deserves furniture as unique as you are. Our Custom Furniture Design service brings your vision to life with handcrafted, high-quality pieces tailored to your needs. Whether you want a rustic dining table, a sleek modern bookshelf, or a custom-built bed frame, we ensure expert craftsmanship, premium materials, and a perfect fit for your home or business. Every piece we create is made with precision, durability, and attention to detail\u2014giving you furniture that\u2019s not only functional but also timeless.\n\n",
+                                "title_size": "h2",
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 16,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-box",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "50ddcd0a",
+                            "settings": {
+                                "slides_name": "Single Service Slides",
+                                "slides": [
+                                    {
+                                        "image": {
+                                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/wooden-furniture-in-kitchen.jpg",
+                                            "id": 1789,
+                                            "alt": "Wooden Furniture in Kitchen",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "725eda9"
+                                    },
+                                    {
+                                        "image": {
+                                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/01\/minimalist-scandinavian-living-room-with-wood-and-white-interior-style-wood-cabinet-shelf-decor-.jpg",
+                                            "id": 22,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "89e51a9"
+                                    },
+                                    {
+                                        "image": {
+                                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/01\/stylish-interior-of-living-room-1.jpg",
+                                            "id": 18,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "e645f23"
+                                    }
+                                ],
+                                "slides_per_view": "1",
+                                "slides_to_scroll": "1",
+                                "height": {
+                                    "unit": "vh",
+                                    "size": 56,
+                                    "sizes": []
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "pagination": "",
+                                "autoplay_speed": 4000,
+                                "pause_on_hover": "",
+                                "pause_on_interaction": "",
+                                "image_size_size": "large",
+                                "space_between": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "arrows_size": {
+                                    "unit": "px",
+                                    "size": 24,
+                                    "sizes": []
+                                },
+                                "play_icon_size": {
+                                    "unit": "px",
+                                    "size": 32,
+                                    "sizes": []
+                                },
+                                "play_icon_text_shadow_text_shadow_type": "yes",
+                                "lightbox_video_width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "48",
+                                    "right": "0",
+                                    "bottom": "48",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "arrows_color": "globals\/colors?id=89f3d73",
+                                    "play_icon_color": "globals\/colors?id=89f3d73"
+                                },
+                                "slides_per_view_tablet": "1",
+                                "slides_to_scroll_tablet": "1",
+                                "height_tablet": {
+                                    "unit": "vh",
+                                    "size": 48,
+                                    "sizes": []
+                                },
+                                "height_mobile": {
+                                    "unit": "vh",
+                                    "size": 32,
+                                    "sizes": []
+                                },
+                                "arrows_size_mobile": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "media-carousel",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1f4f53df",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "title_text": "What We Build",
+                                "description_text": "Our Custom Furniture Design service offers expertly crafted, one-of-a-kind pieces tailored to your style and space. We use premium materials, sustainable practices, and skilled craftsmanship to ensure every piece is durable, functional, and uniquely yours. With custom finishes, precise joinery, and personalized designs, we create furniture that stands out and lasts a lifetime.",
+                                "title_size": "h2",
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-box",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "37220ab9",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_justify_content": "space-between",
+                                "flex_gap": {
+                                    "column": "48",
+                                    "row": "48",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 48
+                                },
+                                "flex_gap_mobile": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 8
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "24",
+                                    "right": "0",
+                                    "bottom": "48",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "flex_direction_tablet": "column",
+                                "flex_gap_tablet": {
+                                    "column": "8",
+                                    "row": "8",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 8
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "b0f76b1",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "Bespoke wardrobes and dressers",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "7dc9ffa"
+                                            },
+                                            {
+                                                "text": "Custom dining tables and chairs",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "f168574"
+                                            },
+                                            {
+                                                "text": "Elegant wooden bed frames and headboards",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "393e197"
+                                            },
+                                            {
+                                                "text": "Tailor-made office desks and shelving",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "24a6929"
+                                            },
+                                            {
+                                                "text": "Built-in bookshelves and media units",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "155b8ac"
+                                            }
+                                        ],
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 8,
+                                            "sizes": []
+                                        },
+                                        "icon_align": "left",
+                                        "icon_self_align": "left",
+                                        "icon_self_vertical_align": "flex-start",
+                                        "icon_vertical_offset": {
+                                            "unit": "px",
+                                            "size": 5,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "icon_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3fbb735",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "Unique wooden benches and storage chests",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "62efcb0"
+                                            },
+                                            {
+                                                "text": "Custom kitchen islands and butcher blocks",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "53b6d3f"
+                                            },
+                                            {
+                                                "text": "Accent cabinets and decorative wooden pieces",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "ef0f584"
+                                            },
+                                            {
+                                                "text": "Reception counters and business furniture",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "4872a5c"
+                                            },
+                                            {
+                                                "text": "Handcrafted coffee tables and side tables",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check-circle",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "03ab8d2"
+                                            }
+                                        ],
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 8,
+                                            "sizes": []
+                                        },
+                                        "icon_align": "left",
+                                        "icon_self_align": "left",
+                                        "icon_self_vertical_align": "flex-start",
+                                        "icon_vertical_offset": {
+                                            "unit": "px",
+                                            "size": 5,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "icon_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "aa4f879",
+                            "settings": {
+                                "editor": "Furniture isn\u2019t just about function\u2014it\u2019s about creating a space that feels like home. With our Custom Furniture Design, you get more than just a product; you get a handcrafted masterpiece built to fit your life. Whether you need a single statement piece or a complete furniture set, we\u2019re here to craft something extraordinary for you."
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "75adde45",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": "33.3333"
+                        },
+                        "flex_gap": {
+                            "column": "40",
+                            "row": "40",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 40
+                        },
+                        "_title": "Sidebar",
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5143f49f",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "flex_justify_content": "center",
+                                "flex_gap": {
+                                    "column": "40",
+                                    "row": "40",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 40
+                                },
+                                "background_background": "classic",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "32",
+                                    "bottom": "40",
+                                    "left": "32",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=secondary"
+                                },
+                                "flex_gap_mobile": {
+                                    "column": "24",
+                                    "row": "24",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 24
+                                },
+                                "padding_mobile": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "padding_tablet": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "32",
+                                    "bottom": "40",
+                                    "left": "32",
+                                    "isLinked": false
+                                },
+                                "flex_align_items": "center",
+                                "_title": "Booking Form",
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "6d15bc3b",
+                                    "settings": {
+                                        "style": "dashed",
+                                        "align": "center",
+                                        "look": "line_text",
+                                        "text": "Request Service",
+                                        "html_tag": "h4",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "text_spacing": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "color": "globals\/colors?id=086467f",
+                                            "typography_typography": "globals\/typography?id=bc8f211",
+                                            "text_color": "globals\/colors?id=89f3d73"
+                                        },
+                                        "text_spacing_mobile": {
+                                            "unit": "px",
+                                            "size": 8,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "35605341",
+                                    "settings": {
+                                        "form_name": "Single Service Form",
+                                        "form_fields": [
+                                            {
+                                                "custom_id": "name",
+                                                "field_label": "Full Name",
+                                                "placeholder": "Full Name",
+                                                "dynamic": {
+                                                    "active": true
+                                                },
+                                                "_id": "3a9efd3",
+                                                "required": "true",
+                                                "width_mobile": "100"
+                                            },
+                                            {
+                                                "custom_id": "email",
+                                                "field_type": "email",
+                                                "required": "true",
+                                                "field_label": "Email Address",
+                                                "placeholder": "Email Address",
+                                                "_id": "feb835c"
+                                            },
+                                            {
+                                                "_id": "30001f3",
+                                                "field_type": "tel",
+                                                "field_label": "Phone Number",
+                                                "placeholder": "Phone Number",
+                                                "required": "true",
+                                                "custom_id": "field_30001f3"
+                                            },
+                                            {
+                                                "_id": "7b724ba",
+                                                "field_label": "Required Services",
+                                                "placeholder": "Required Services",
+                                                "required": "true",
+                                                "custom_id": "field_7b724ba"
+                                            },
+                                            {
+                                                "_id": "a51aeff",
+                                                "field_label": "Address",
+                                                "placeholder": "Address",
+                                                "required": "true",
+                                                "custom_id": "field_a51aeff"
+                                            },
+                                            {
+                                                "_id": "28d7a8b",
+                                                "field_type": "date",
+                                                "field_label": "Date Of Visit",
+                                                "placeholder": "Date of Visit",
+                                                "required": "true",
+                                                "use_native_date": "",
+                                                "width": "50",
+                                                "custom_id": "field_28d7a8b"
+                                            },
+                                            {
+                                                "field_type": "time",
+                                                "field_label": "Time of Visit",
+                                                "placeholder": "Time of Visit",
+                                                "required": "true",
+                                                "use_native_time": "",
+                                                "width": "50",
+                                                "custom_id": "field_e146676",
+                                                "_id": "e146676"
+                                            },
+                                            {
+                                                "_id": "32d4dc8",
+                                                "field_type": "honeypot",
+                                                "custom_id": "field_32d4dc8"
+                                            },
+                                            {
+                                                "field_type": "honeypot",
+                                                "custom_id": "field_f3e1660",
+                                                "_id": "f3e1660"
+                                            },
+                                            {
+                                                "field_type": "honeypot",
+                                                "custom_id": "field_36a1dd8",
+                                                "_id": "36a1dd8"
+                                            },
+                                            {
+                                                "field_type": "honeypot",
+                                                "custom_id": "field_c3fc17d",
+                                                "_id": "c3fc17d"
+                                            }
+                                        ],
+                                        "show_labels": "",
+                                        "step_next_label": "Next",
+                                        "step_previous_label": "Previous",
+                                        "button_text": "Schedule Booking",
+                                        "email_content": "[all-fields]",
+                                        "email_content_2": "[all-fields]",
+                                        "form_id": "main_cta_form",
+                                        "success_message": "Your submission was successful.",
+                                        "error_message": "Your submission failed because of an error.",
+                                        "server_message": "Your submission failed because of a server error.",
+                                        "invalid_message": "Your submission failed because the form is invalid.",
+                                        "required_field_message": "This field is required.",
+                                        "field_background_color": "",
+                                        "column_gap": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "row_gap": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "previous_button_text_color": "",
+                                        "previous_button_text_color_hover": "",
+                                        "__globals__": {
+                                            "message_typography_typography": "globals\/typography?id=85b0718",
+                                            "success_message_color": "globals\/colors?id=89f3d73",
+                                            "error_message_color": "globals\/colors?id=fc571a8",
+                                            "inline_message_color": "globals\/colors?id=fc571a8",
+                                            "button_typography_typography": "globals\/typography?id=accent",
+                                            "button_background_color": "globals\/colors?id=primary",
+                                            "button_text_color": "globals\/colors?id=89f3d73",
+                                            "button_border_color": "globals\/colors?id=primary",
+                                            "button_background_hover_color": "globals\/colors?id=accent",
+                                            "button_hover_color": "globals\/colors?id=89f3d73",
+                                            "button_hover_border_color": "globals\/colors?id=accent",
+                                            "field_typography_typography": "globals\/typography?id=c953db7"
+                                        },
+                                        "button_border_border": "solid",
+                                        "button_border_width": {
+                                            "unit": "px",
+                                            "top": "2",
+                                            "right": "2",
+                                            "bottom": "2",
+                                            "left": "2",
+                                            "isLinked": true
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "form",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "58df54d",
+                            "settings": {
+                                "bg_image": {
+                                    "url": "",
+                                    "id": "",
+                                    "size": ""
+                                },
+                                "graphic_element": "icon",
+                                "selected_icon": {
+                                    "value": "fas fa-phone",
+                                    "library": "fa-solid"
+                                },
+                                "title": "Talk with an Expert",
+                                "title_tag": "div",
+                                "description": "(123) 456 7890",
+                                "button": "",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                },
+                                "link_click": "box",
+                                "icon_view": "stacked",
+                                "icon_shape": "square",
+                                "icon_spacing": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 24,
+                                    "sizes": []
+                                },
+                                "icon_padding": {
+                                    "unit": "px",
+                                    "size": 16,
+                                    "sizes": []
+                                },
+                                "title_spacing": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "icon_primary_color": "globals\/colors?id=primary",
+                                    "icon_secondary_color": "globals\/colors?id=89f3d73",
+                                    "content_bg_color": "globals\/colors?id=89f3d73",
+                                    "title_color": "globals\/colors?id=3cc3f85",
+                                    "description_color": "globals\/colors?id=secondary",
+                                    "title_typography_typography": "globals\/typography?id=accent",
+                                    "description_typography_typography": "globals\/typography?id=b5e969f",
+                                    "description_color_hover": "globals\/colors?id=accent"
+                                },
+                                "_animation": "zoomIn"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "call-to-action",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "666d3c10",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "flex_gap": {
+                                    "column": "40",
+                                    "row": "40",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 40
+                                },
+                                "flex_gap_mobile": {
+                                    "column": "24",
+                                    "row": "24",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 24
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "32",
+                                    "bottom": "40",
+                                    "left": "32",
+                                    "isLinked": false
+                                },
+                                "padding_tablet": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "32",
+                                    "bottom": "40",
+                                    "left": "32",
+                                    "isLinked": false
+                                },
+                                "padding_mobile": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=fc571a8",
+                                    "border_color": "globals\/colors?id=fc571a8"
+                                },
+                                "border_border": "solid",
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "2",
+                                    "right": "2",
+                                    "bottom": "2",
+                                    "left": "2",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "86a1d7e",
+                                    "settings": {
+                                        "style": "dashed",
+                                        "align": "center",
+                                        "look": "line_text",
+                                        "text": "Our Services",
+                                        "html_tag": "h4",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "text_spacing": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "color": "globals\/colors?id=086467f",
+                                            "typography_typography": "globals\/typography?id=bc8f211",
+                                            "text_color": "globals\/colors?id=secondary"
+                                        },
+                                        "text_spacing_mobile": {
+                                            "unit": "px",
+                                            "size": 8,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "78e546ca",
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "text": "Custom Furniture Design",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "_id": "0d4be6f",
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                }
+                                            },
+                                            {
+                                                "text": "Cabinetry and Storage",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                },
+                                                "_id": "fa246b8"
+                                            },
+                                            {
+                                                "text": "Wooden Flooring",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                },
+                                                "_id": "6a1627f"
+                                            },
+                                            {
+                                                "text": "Built-In Furniture Solutions",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                },
+                                                "_id": "98508d6"
+                                            },
+                                            {
+                                                "text": "Outdoor Carpentry",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                },
+                                                "_id": "06c1254"
+                                            },
+                                            {
+                                                "text": "Home Renovation Carpentry",
+                                                "selected_icon": {
+                                                    "value": "fas fa-chevron-right",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "#",
+                                                    "is_external": "",
+                                                    "nofollow": "",
+                                                    "custom_attributes": ""
+                                                },
+                                                "_id": "0fe411e"
+                                            }
+                                        ],
+                                        "space_between": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "icon_color": "#836B55",
+                                        "icon_color_hover": "#996A38",
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 12,
+                                            "sizes": []
+                                        },
+                                        "text_indent": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "icon_self_align": "left",
+                                        "icon_self_vertical_align": "center",
+                                        "text_color": "#1B110E",
+                                        "text_color_hover": "#1B110E",
+                                        "__globals__": {
+                                            "icon_color": "globals\/colors?id=primary",
+                                            "text_color": "globals\/colors?id=secondary",
+                                            "icon_typography_typography": "",
+                                            "icon_color_hover": "globals\/colors?id=accent",
+                                            "text_color_hover": "globals\/colors?id=accent"
+                                        },
+                                        "icon_typography_font_family": "Roboto",
+                                        "icon_typography_font_size": {
+                                            "unit": "rem",
+                                            "size": 0.9,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_font_weight": "400",
+                                        "icon_typography_text_transform": "none",
+                                        "icon_typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.3,
+                                            "sizes": []
+                                        },
+                                        "icon_typography_word_spacing": {
+                                            "unit": "px",
+                                            "size": "",
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-list",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "69a368ea",
+                            "settings": {
+                                "text": "Download Brochure",
+                                "selected_icon": {
+                                    "value": "fas fa-download",
+                                    "library": "fa-solid"
+                                },
+                                "icon_align": "row-reverse",
+                                "icon_indent": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "align": "justify",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_animation": "fadeInUp",
+                                "animation_duration": "slow",
+                                "__globals__": {
+                                    "button_text_color": "globals\/colors?id=secondary",
+                                    "typography_typography": "globals\/typography?id=accent"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "3c6f607d",
+            "settings": {
+                "flex_direction": "column",
+                "container_type": "grid",
+                "grid_columns_grid": {
+                    "unit": "fr",
+                    "size": 4,
+                    "sizes": []
+                },
+                "grid_rows_grid": {
+                    "unit": "fr",
+                    "size": 1,
+                    "sizes": []
+                },
+                "grid_gaps": {
+                    "column": "24",
+                    "row": "24",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "presetTitle": "Grid",
+                "presetIcon": "eicon-container-grid",
+                "grid_columns_grid_tablet": {
+                    "unit": "fr",
+                    "size": 2,
+                    "sizes": []
+                },
+                "grid_rows_grid_tablet": {
+                    "unit": "fr",
+                    "size": 2,
+                    "sizes": []
+                },
+                "grid_rows_grid_mobile": {
+                    "unit": "fr",
+                    "size": 4,
+                    "sizes": []
+                },
+                "grid_gaps_tablet": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "grid_gaps_mobile": {
+                    "column": "16",
+                    "row": "16",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                },
+                "_title": "Features",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "40",
+                    "bottom": "0",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "20",
+                    "bottom": "0",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "margin_mobile": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "68493bd0",
+                    "settings": {
+                        "selected_icon": {
+                            "value": "fas fa-award",
+                            "library": "fa-solid"
+                        },
+                        "title_text": "Premium Quality",
+                        "description_text": "High-grade wood and finishes for durability and long-lasting beauty.",
+                        "text_align": "center",
+                        "icon_space": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "title_bottom_space": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "_background_color": "globals\/colors?id=89f3d73",
+                            "primary_color": "globals\/colors?id=primary",
+                            "title_color": "",
+                            "description_color": "",
+                            "title_typography_typography": "globals\/typography?id=b5e969f",
+                            "_border_color": "globals\/colors?id=fc571a8"
+                        },
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 40,
+                            "sizes": []
+                        },
+                        "_animation": "fadeInUp",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Saira Condensed",
+                        "title_typography_font_size": {
+                            "unit": "rem",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_tablet": {
+                            "unit": "rem",
+                            "size": 1.4,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                            "unit": "rem",
+                            "size": 1.3,
+                            "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "_background_color": "#1B110E",
+                        "primary_color": "#836B55",
+                        "_padding": {
+                            "unit": "px",
+                            "top": "28",
+                            "right": "20",
+                            "bottom": "28",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_background_background": "classic",
+                        "_border_border": "solid",
+                        "_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-box",
+                    "elType": "widget"
+                },
+                {
+                    "id": "45f323ff",
+                    "settings": {
+                        "selected_icon": {
+                            "value": "fas fa-tools",
+                            "library": "fa-solid"
+                        },
+                        "title_text": "Expert Craftsmanship",
+                        "description_text": "Skilled professionals delivering exceptional and precise woodwork.",
+                        "text_align": "center",
+                        "icon_space": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "title_bottom_space": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "_background_color": "globals\/colors?id=89f3d73",
+                            "primary_color": "globals\/colors?id=primary",
+                            "title_color": "",
+                            "description_color": "",
+                            "title_typography_typography": "globals\/typography?id=b5e969f",
+                            "_border_color": "globals\/colors?id=fc571a8"
+                        },
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 40,
+                            "sizes": []
+                        },
+                        "_animation": "fadeInUp",
+                        "primary_color": "#836B55",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Saira Condensed",
+                        "title_typography_font_size": {
+                            "unit": "rem",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_tablet": {
+                            "unit": "rem",
+                            "size": 1.4,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                            "unit": "rem",
+                            "size": 1.3,
+                            "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "28",
+                            "right": "20",
+                            "bottom": "28",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_background_background": "classic",
+                        "_background_color": "#1B110E",
+                        "_border_border": "solid",
+                        "_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-box",
+                    "elType": "widget"
+                },
+                {
+                    "id": "55c43e30",
+                    "settings": {
+                        "selected_icon": {
+                            "value": "fas fa-medal",
+                            "library": "fa-solid"
+                        },
+                        "title_text": "Warranty and Support",
+                        "description_text": "Backed by warranty and dedicated support for lasting satisfaction.",
+                        "text_align": "center",
+                        "icon_space": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "title_bottom_space": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "_background_color": "globals\/colors?id=89f3d73",
+                            "primary_color": "globals\/colors?id=primary",
+                            "title_color": "",
+                            "description_color": "",
+                            "title_typography_typography": "globals\/typography?id=b5e969f",
+                            "_border_color": "globals\/colors?id=fc571a8"
+                        },
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 40,
+                            "sizes": []
+                        },
+                        "_animation": "fadeInUp",
+                        "primary_color": "#836B55",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Saira Condensed",
+                        "title_typography_font_size": {
+                            "unit": "rem",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_tablet": {
+                            "unit": "rem",
+                            "size": 1.4,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                            "unit": "rem",
+                            "size": 1.3,
+                            "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "28",
+                            "right": "20",
+                            "bottom": "28",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_background_background": "classic",
+                        "_background_color": "#1B110E",
+                        "_border_border": "solid",
+                        "_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-box",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6f0d48d3",
+                    "settings": {
+                        "selected_icon": {
+                            "value": "fas fa-recycle",
+                            "library": "fa-solid"
+                        },
+                        "title_text": "Eco-Friendly Practices",
+                        "description_text": "Sustainably sourced materials and eco-friendly processes.",
+                        "text_align": "center",
+                        "icon_space": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "title_bottom_space": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "_background_color": "globals\/colors?id=89f3d73",
+                            "primary_color": "globals\/colors?id=primary",
+                            "title_color": "",
+                            "description_color": "",
+                            "title_typography_typography": "globals\/typography?id=b5e969f",
+                            "_border_color": "globals\/colors?id=fc571a8"
+                        },
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 40,
+                            "sizes": []
+                        },
+                        "_animation": "fadeInUp",
+                        "primary_color": "#836B55",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Saira Condensed",
+                        "title_typography_font_size": {
+                            "unit": "rem",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_tablet": {
+                            "unit": "rem",
+                            "size": 1.4,
+                            "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                            "unit": "rem",
+                            "size": 1.3,
+                            "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.2,
+                            "sizes": []
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "28",
+                            "right": "20",
+                            "bottom": "28",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "_background_background": "classic",
+                        "_background_color": "#1B110E",
+                        "_border_border": "solid",
+                        "_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "animation_duration": "slow"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-box",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": true,
+            "elType": "container"
+        },
+        {
+            "id": "335b71b8",
+            "settings": {
+                "flex_direction": "column",
+                "container_type": "grid",
+                "grid_columns_grid": {
+                    "unit": "fr",
+                    "size": 6,
+                    "sizes": []
+                },
+                "grid_rows_grid": {
+                    "unit": "fr",
+                    "size": 1,
+                    "sizes": []
+                },
+                "grid_gaps": {
+                    "column": "60",
+                    "row": "60",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "grid_justify_items": "center",
+                "grid_align_items": "center",
+                "margin": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "presetTitle": "Grid",
+                "presetIcon": "eicon-container-grid",
+                "grid_columns_grid_tablet": {
+                    "unit": "fr",
+                    "size": 6,
+                    "sizes": []
+                },
+                "grid_columns_grid_mobile": {
+                    "unit": "fr",
+                    "size": 3,
+                    "sizes": []
+                },
+                "grid_rows_grid_tablet": {
+                    "unit": "fr",
+                    "size": 1,
+                    "sizes": []
+                },
+                "grid_rows_grid_mobile": {
+                    "unit": "fr",
+                    "size": 2,
+                    "sizes": []
+                },
+                "grid_gaps_tablet": {
+                    "column": "32",
+                    "row": "32",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "grid_gaps_mobile": {
+                    "column": "16",
+                    "row": "16",
+                    "isLinked": true,
+                    "unit": "px"
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "40",
+                    "bottom": "0",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "20",
+                    "bottom": "0",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "_title": "Clients Logo",
+                "__globals__": {
+                    "background_color": "globals\/colors?id=fc571a8",
+                    "border_color": ""
+                },
+                "background_color": "#D4C6BD",
+                "border_width": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "7d19788c",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-22-1.png",
+                            "id": 890,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "8d48872",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-12.png",
+                            "id": 893,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1d848dde",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-28.png",
+                            "id": 889,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "185add1b",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-6-1.png",
+                            "id": 897,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "28b0a0e9",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-7.png",
+                            "id": 895,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "5287b5e8",
+                    "settings": {
+                        "image": {
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Logo-15.png",
+                            "id": 891,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "align": "center",
+                        "width": {
+                            "unit": "%",
+                            "size": 64,
+                            "sizes": []
+                        },
+                        "opacity": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "opacity_hover": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "background_hover_transition": {
+                            "unit": "px",
+                            "size": 0.6,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 80,
+                            "sizes": []
+                        },
+                        "_animation": "zoomIn"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "1a517817",
+            "settings": {
+                "flex_direction": "row",
+                "flex_gap": {
+                    "unit": "px",
+                    "size": 60,
+                    "column": "60",
+                    "row": "60",
+                    "isLinked": true
+                },
+                "flex_direction_mobile": "column",
+                "flex_gap_tablet": {
+                    "column": "40",
+                    "row": "40",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 40
+                },
+                "flex_gap_mobile": {
+                    "column": "40",
+                    "row": "40",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 40
+                },
+                "flex_wrap_tablet": "wrap",
+                "flex_wrap_mobile": "nowrap",
+                "flex_align_content": "center",
+                "background_background": "classic",
+                "margin": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "40",
+                    "bottom": "0",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "20",
+                    "bottom": "0",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary",
+                    "background_overlay_color": "globals\/colors?id=secondary"
+                },
+                "_title": "Service Guarantee",
+                "background_image": {
+                    "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/carpenter-tools-on-workbench-carpentry-work-with-old-tools-diy-equipment-for-carpenter-woodwork.jpg",
+                    "id": 359,
+                    "size": "",
+                    "alt": "Carpenter tools on workbench. Carpentry work with old tools. DIY equipment for carpenter. Woodwork",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "fixed",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.8,
+                    "sizes": []
+                },
+                "margin_mobile": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "6d15e4cf",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 48
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_align_items_tablet": "center",
+                        "flex_align_items_mobile": "flex-start",
+                        "flex_gap": {
+                            "column": "12",
+                            "row": "12",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 12
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "80",
+                            "right": "0",
+                            "bottom": "80",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "2bfb0466",
+                            "settings": {
+                                "icon_list": [
+                                    {
+                                        "text": "Service Guarantee",
+                                        "selected_icon": {
+                                            "value": "fas fa-expand",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "d2c78ad"
+                                    }
+                                ],
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                },
+                                "icon_self_align": "left",
+                                "icon_self_vertical_align": "center",
+                                "__globals__": {
+                                    "icon_color": "globals\/colors?id=fc571a8",
+                                    "icon_typography_typography": "globals\/typography?id=bc8f211",
+                                    "text_color": "globals\/colors?id=fc571a8"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2cd489a",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "title_text": "Guaranteed Quality & Dedicated Support",
+                                "description_text": "We stand by our craftsmanship with a solid guarantee for your satisfaction. Every project is built with high-quality materials and precision. We don\u2019t just finish a project and leave\u2014we provide dedicated after-service support for lasting quality.",
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "title_typography_typography": "",
+                                    "title_color": "globals\/colors?id=89f3d73",
+                                    "description_color": "globals\/colors?id=4b3e596"
+                                },
+                                "text_align_tablet": "center",
+                                "text_align_mobile": "left",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "title_size": "h2",
+                                "title_color": "#FFFFFF",
+                                "title_typography_font_family": "Saira Condensed",
+                                "title_typography_font_size": {
+                                    "unit": "rem",
+                                    "size": 2.6,
+                                    "sizes": []
+                                },
+                                "title_typography_font_size_tablet": {
+                                    "unit": "rem",
+                                    "size": 2.4,
+                                    "sizes": []
+                                },
+                                "title_typography_font_size_mobile": {
+                                    "unit": "rem",
+                                    "size": 1.9,
+                                    "sizes": []
+                                },
+                                "title_typography_font_weight": "700",
+                                "title_typography_text_transform": "uppercase",
+                                "title_typography_line_height": {
+                                    "unit": "em",
+                                    "size": 1.1,
+                                    "sizes": []
+                                },
+                                "description_color": "#FFFFFFD6"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-box",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5cb970bc",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 34,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 48,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_justify_content": "center",
+                        "flex_justify_content_tablet": "center",
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "24",
+                            "right": "0",
+                            "bottom": "24",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "31c5942d",
+                            "settings": {
+                                "icon_list": [
+                                    {
+                                        "text": "12-month workmanship guarantee.",
+                                        "selected_icon": {
+                                            "value": "fas fa-check-circle",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "f236e40"
+                                    },
+                                    {
+                                        "text": "Free post-installation check.",
+                                        "selected_icon": {
+                                            "value": "fas fa-check-circle",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "3808bc6"
+                                    },
+                                    {
+                                        "text": "100% quality assurance on materials.",
+                                        "selected_icon": {
+                                            "value": "fas fa-check-circle",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "384ec12"
+                                    },
+                                    {
+                                        "text": "Responsive after-service support.",
+                                        "selected_icon": {
+                                            "value": "fas fa-check-circle",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "ea630cc"
+                                    },
+                                    {
+                                        "text": "Satisfaction first approach.",
+                                        "selected_icon": {
+                                            "value": "fas fa-check-circle",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "4e6c4d5"
+                                    }
+                                ],
+                                "space_between": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "icon_align": "left",
+                                "text_indent": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "icon_self_align": "left",
+                                "icon_self_vertical_align": "center",
+                                "__globals__": {
+                                    "icon_color": "globals\/colors?id=fc571a8",
+                                    "icon_typography_typography": "globals\/typography?id=text",
+                                    "text_color": "globals\/colors?id=89f3d73"
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "733991de",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 36,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 43,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_justify_content": "center",
+                        "flex_align_items": "center",
+                        "background_background": "classic",
+                        "padding": {
+                            "unit": "px",
+                            "top": "48",
+                            "right": "48",
+                            "bottom": "48",
+                            "left": "48",
+                            "isLinked": true
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "24c87f1e",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/02\/Award-Warranty-Badges-illustrator-12.png",
+                                    "id": 1140,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "_animation": "zoomIn",
+                                "animation_duration": "slow"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "582d7009",
+            "settings": {
+                "flex_direction": "row",
+                "flex_gap": {
+                    "unit": "px",
+                    "size": null,
+                    "column": "",
+                    "row": "",
+                    "isLinked": true
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "overflow": "hidden",
+                "_title": "Why Choose us",
+                "flex_direction_tablet": "column",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "16e7b4fd",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 100
+                        },
+                        "flex_gap": {
+                            "column": "12",
+                            "row": "12",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 12
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "100",
+                            "right": "0",
+                            "bottom": "100",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "z_index": 2,
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "100",
+                            "right": "80",
+                            "bottom": "100",
+                            "left": "80",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "80",
+                            "right": "20",
+                            "bottom": "100",
+                            "left": "20",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5e0b30e6",
+                            "settings": {
+                                "icon_list": [
+                                    {
+                                        "text": "Why Choose Us?",
+                                        "selected_icon": {
+                                            "value": "fas fa-expand",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "d2c78ad"
+                                    }
+                                ],
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                },
+                                "icon_self_align": "left",
+                                "icon_self_vertical_align": "center",
+                                "__globals__": {
+                                    "icon_color": "globals\/colors?id=accent",
+                                    "icon_typography_typography": "globals\/typography?id=bc8f211",
+                                    "text_color": "globals\/colors?id=accent"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1a590f5f",
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "title_text": "Building Trust Through Craftsmanship",
+                                "description_text": "Our commitment to excellence is reflected in every plank, joint, and finish, ensuring that your space is not just functional but also truly unique. From custom furniture to large-scale renovations, we combine timeless carpentry techniques with modern innovations to bring your vision to life.",
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "title_typography_typography": ""
+                                },
+                                "title_size": "h2",
+                                "title_typography_font_family": "Saira Condensed",
+                                "title_typography_font_size": {
+                                    "unit": "rem",
+                                    "size": 2.6,
+                                    "sizes": []
+                                },
+                                "title_typography_font_size_tablet": {
+                                    "unit": "rem",
+                                    "size": 2.4,
+                                    "sizes": []
+                                },
+                                "title_typography_font_size_mobile": {
+                                    "unit": "rem",
+                                    "size": 1.9,
+                                    "sizes": []
+                                },
+                                "title_typography_font_weight": "700",
+                                "title_typography_text_transform": "uppercase",
+                                "title_typography_line_height": {
+                                    "unit": "em",
+                                    "size": 1.1,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-box",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "5ef862e1",
+                            "settings": {
+                                "icon_list": [
+                                    {
+                                        "text": "Tailored solutions crafted to reflect your unique style and needs.",
+                                        "_id": "6e1e5bb",
+                                        "selected_icon": {
+                                            "value": "fas fa-tools",
+                                            "library": "fa-solid"
+                                        }
+                                    },
+                                    {
+                                        "text": "Seamless process from consultation to delivery and installation.",
+                                        "_id": "161e91d",
+                                        "selected_icon": {
+                                            "value": "fas fa-layer-group",
+                                            "library": "fa-solid"
+                                        }
+                                    },
+                                    {
+                                        "text": "Dedicated to creating durable, functional, and elegant designs.",
+                                        "_id": "e61a3da",
+                                        "selected_icon": {
+                                            "value": "fas fa-swatchbook",
+                                            "library": "fa-solid"
+                                        }
+                                    }
+                                ],
+                                "space_between": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "icon_color": "#836B55",
+                                "icon_self_align": "left",
+                                "icon_self_vertical_align": "flex-start",
+                                "icon_vertical_offset": {
+                                    "unit": "px",
+                                    "size": 6,
+                                    "sizes": []
+                                },
+                                "icon_typography_typography": "custom",
+                                "icon_typography_font_family": "Roboto",
+                                "icon_typography_font_size": {
+                                    "unit": "rem",
+                                    "size": 1,
+                                    "sizes": []
+                                },
+                                "icon_typography_font_weight": "400",
+                                "icon_typography_line_height": {
+                                    "unit": "em",
+                                    "size": 1.5,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "icon_color": "globals\/colors?id=primary",
+                                    "icon_typography_typography": "globals\/typography?id=ce2976e",
+                                    "text_color": "globals\/colors?id=secondary"
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                },
+                                "text_indent": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1ec4f03a",
+                            "settings": {
+                                "text": "More About Us",
+                                "icon_align": "row-reverse",
+                                "icon_indent": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=fc571a8",
+                                    "button_text_color": "",
+                                    "hover_color": "globals\/colors?id=secondary",
+                                    "border_color": "globals\/colors?id=accent",
+                                    "button_hover_border_color": "",
+                                    "button_background_hover_color": "globals\/colors?id=secondary",
+                                    "typography_typography": ""
+                                },
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "2",
+                                    "right": "2",
+                                    "bottom": "2",
+                                    "left": "2",
+                                    "isLinked": true
+                                },
+                                "_animation": "fadeInUp",
+                                "button_hover_transition_duration": {
+                                    "unit": "s",
+                                    "size": 0.6,
+                                    "sizes": []
+                                },
+                                "hover_color": "#1B110E",
+                                "button_background_hover_background": "",
+                                "button_background_hover_color": "#1B110E",
+                                "border_color": "#978673",
+                                "typography_font_family": "Saira Condensed",
+                                "typography_font_size": {
+                                    "unit": "rem",
+                                    "size": 0.9,
+                                    "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "typography_text_transform": "uppercase",
+                                "typography_font_style": "normal",
+                                "typography_line_height": {
+                                    "unit": "em",
+                                    "size": 1.2,
+                                    "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                    "unit": "px",
+                                    "size": 0.2,
+                                    "sizes": []
+                                },
+                                "background_background": ""
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "28c31ce7",
+                    "settings": {
+                        "flex_direction": "column",
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 58
+                        },
+                        "flex_justify_content": "flex-end",
+                        "background_background": "classic",
+                        "background_image": {
+                            "id": 20,
+                            "url": "https:\/\/nailknot.oxaart.dev\/wp-content\/uploads\/2025\/01\/carpenter-working-at-the-carpentry-manufacturing.jpg"
+                        },
+                        "background_position": "center center",
+                        "background_overlay_image": {
+                            "url": "",
+                            "id": "",
+                            "size": "",
+                            "alt": "An abstract structure made of wooden beams and a metal arc reflects the light of electric lighting.",
+                            "source": "library"
+                        },
+                        "background_overlay_position": "center center",
+                        "background_overlay_repeat": "no-repeat",
+                        "background_overlay_size": "cover",
+                        "background_overlay_opacity": {
+                            "unit": "px",
+                            "size": 1,
+                            "sizes": []
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=fd664c5",
+                            "background_overlay_color": "globals\/colors?id=0ae4073",
+                            "background_overlay_color_b": "globals\/colors?id=563bbdf"
+                        },
+                        "width_tablet": {
+                            "unit": "vw",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "vw",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "min_height": {
+                            "unit": "vh",
+                            "size": 60,
+                            "sizes": []
+                        },
+                        "min_height_tablet": {
+                            "unit": "vh",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "min_height_mobile": {
+                            "unit": "vh",
+                            "size": 48,
+                            "sizes": []
+                        },
+                        "flex_align_items": "flex-end",
+                        "background_repeat": "no-repeat",
+                        "background_size": "cover",
+                        "background_overlay_background": "gradient",
+                        "background_overlay_color_stop": {
+                            "unit": "%",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "background_overlay_gradient_angle": {
+                            "unit": "deg",
+                            "size": 90,
+                            "sizes": []
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "80",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_flex_size": "none",
+                        "_flex_grow": 3,
+                        "_element_width": "initial",
+                        "background_overlay_color_b_stop": {
+                            "unit": "%",
+                            "size": 72,
+                            "sizes": []
+                        },
+                        "background_overlay_gradient_position": "center left",
+                        "flex_justify_content_tablet": "flex-start",
+                        "flex_align_items_tablet": "flex-end",
+                        "background_overlay_color_b_stop_tablet": {
+                            "unit": "%",
+                            "size": ""
+                        },
+                        "background_overlay_gradient_angle_tablet": {
+                            "unit": "deg",
+                            "size": ""
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "7df9c0c7",
+                            "settings": {
+                                "starting_number": 250,
+                                "ending_number": 250,
+                                "suffix": "+",
+                                "duration": 100,
+                                "thousand_separator": "",
+                                "title": "Happy Clients",
+                                "title_gap": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "number_gap": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "-72",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "24",
+                                    "right": "24",
+                                    "bottom": "24",
+                                    "left": "24",
+                                    "isLinked": true
+                                },
+                                "_z_index": 1,
+                                "_animation": "fadeInLeft",
+                                "_background_background": "classic",
+                                "__globals__": {
+                                    "_background_color": "globals\/colors?id=primary",
+                                    "typography_number_typography": "globals\/typography?id=secondary",
+                                    "number_color": "globals\/colors?id=89f3d73",
+                                    "typography_title_typography": "globals\/typography?id=c953db7",
+                                    "title_color": "globals\/colors?id=4b3e596"
+                                },
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "-52",
+                                    "right": "40",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin_mobile": {
+                                    "unit": "px",
+                                    "top": "-52",
+                                    "right": "20",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "counter",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "20d7a387",
+            "settings": {
+                "flex_direction": "column",
+                "content_width": "full",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "_title": "Global Block: CTA Banner",
+                "margin_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "overflow": "hidden",
+                "margin_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "4345d0e2",
+                    "settings": {
+                        "template_id": "543"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "template",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
